@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programming rumah vina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="wrapper">
+      <div class="logo"><a href="#">4ul4 V1n4</a></div>
+      <div class="menu">
+        <ul>
+          <li><a href="#" onclick="loadPage('home.html')">Home</a></li>
+          <li><a href="#" onclick="loadPage('about.html')">About</a></li>
+          <li><a href="#" onclick="loadPage('contact.html')">Contact</a></li>
+          <li><a href="#" class="tbl-biru">Sign up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HALAMAN BERUBAH DI SINI TANPA RELOAD -->
+  <div id="content" class="wrapper"></div>
+
+  <!-- AUDIO -->
+  <audio id="bgm" src="music.mp3" muted loop></audio>
+
+  <!-- SCRIPT -->
+  <script src="music.js"></script>
+
+  <script>
+    function loadPage(page) {
+      fetch(page)
+        .then(res => res.text())
+        .then(data => {
+          document.getElementById("content").innerHTML = data;
+        });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      loadPage("home.html"); // halaman default
+    });
+  </script>
+
+</body>
+</html>

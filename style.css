@@ -1,0 +1,220 @@
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: #fff;
+}
+
+/* ---------- WRAPPER ---------- */
+.wrapper {
+    width: 1100px;
+    max-width: 95%;
+    margin: auto;
+    position: relative;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    padding: 10px 0;
+    z-index: 100;
+    background: #fff;
+    border-bottom: 1px solid #001d84;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 800;
+    font-family: courier;
+    color: #001d84;
+}
+
+.menu {
+    margin-left: auto;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu ul li a {
+    color: #000;
+    font-weight: bold;
+}
+
+.menu ul li a:hover {
+    color: #e50882;
+    text-decoration: underline;
+}
+
+/* ---------- SECTION (HOME) ---------- */
+section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 40px 0;
+}
+
+section img {
+    width: 50%;
+    max-width: 450px;
+    border-radius: 10px;
+}
+
+.kolom {
+    flex: 1;
+}
+
+.kolom .deskripsi {
+    font-size: 20px;
+    font-weight: bold;
+    color: #001d84;
+    font-family: "Comic Sans MS";
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 800;
+    font-family: "Comic Sans MS";
+    color: #001d84;
+    margin-bottom: 15px;
+}
+
+p {
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+/* ---------- BUTTON ---------- */
+a.tbl-biru,
+a.tbl-pink {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    color: #fff;
+    transition: 0.3s;
+}
+
+a.tbl-biru {
+    background: #325786;
+}
+a.tbl-biru:hover {
+    background: #e50882;
+}
+
+a.tbl-pink {
+    background: #3114da;
+}
+a.tbl-pink:hover {
+    background: #ec24c1;
+}
+
+/* ---------- CONTACT PAGE ---------- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form input[type="submit"] {
+    background: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background: #0056b3;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-section h3 {
+    font-size: 25px;
+    color: #325786;
+}
+
+.footer-section a {
+    color: #000;
+}
+
+.footer-section a:hover {
+    color: #fff;
+    background: #31457b;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+/* ---------- COPYRIGHT ---------- */
+#copyright {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+/* ---------- RESPONSIVE (HP) ---------- */
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        text-align: center;
+        padding-bottom: 15px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        margin-top: 10px;
+        gap: 10px;
+        width: 100%;
+    }
+
+    section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section img {
+        width: 80%;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
